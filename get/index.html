@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kibble Crash: Duche &amp; Mabel – free on Android and iPhone</title>
+<meta name="description" content="Two real dogs, one cardboard kart. Download Kibble Crash free on Android and iPhone.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kibble Crash: Duche &amp; Mabel">
+<meta property="og:description" content="Out now! Free on Android and iPhone.">
+<meta property="og:url" content="https://nikushamikava2-debug.github.io/kibble-crash/get/">
+<meta property="og:image" content="https://nikushamikava2-debug.github.io/kibble-crash/get/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<script>
+  // Phones go straight to their own store; everyone else (and anyone who comes back) gets the two buttons.
+  (function () {
+    var ua = navigator.userAgent, to = "";
+    if (/android/i.test(ua)) to = "https://play.google.com/store/apps/details?id=com.duchemabel.kibblecrash";
+    else if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1))
+      to = "https://apps.apple.com/app/id6849369251";
+    if (to) location.replace(to);
+  })();
+</script>
+<style>
+  @font-face { font-family: Lilita; src: url(LilitaOne-Regular.ttf); font-display: swap; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center;
+         padding: 28px 20px; text-align: center; font-family: Lilita, "Arial Black", sans-serif; color: #2b1a0e;
+         background: linear-gradient(#86c1ea, #d3ecf9) fixed; }
+  h1 { margin: 0; font-size: clamp(3rem, 14vw, 5.2rem); line-height: .98; font-weight: 400; color: #f6c445;
+       -webkit-text-stroke: .16em #2b1a0e; paint-order: stroke fill; }
+  .sub { display: inline-block; margin: 14px 0 0; padding: 7px 20px; font-size: 1.35rem; color: #fff4e0; background: #7c4db2;
+         border: 4px solid #2b1a0e; border-radius: 14px; }
+  img { display: block; width: min(88vw, 460px); height: auto; margin: 24px 0 18px; }
+  p { margin: 0 0 16px; font-size: 1.4rem; }
+  .go { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+  .go a { width: 250px; padding: 15px 12px; font-size: 1.45rem; color: #2b1a0e; text-decoration: none; background: #f6c445;
+          border: 4px solid #2b1a0e; border-radius: 16px; box-shadow: 0 5px 0 #2b1a0e; }
+  .go a:active { transform: translateY(4px); box-shadow: 0 1px 0 #2b1a0e; }
+  .go a:focus-visible { outline: 4px solid #7c4db2; outline-offset: 4px; }
+  footer { margin-top: 26px; font: .95rem system-ui, sans-serif; }
+  footer a { color: #2b1a0e; }
+</style>
+</head>
+<body>
+<h1>KIBBLE<br>CRASH</h1>
+<div class="sub">DUCHE &amp; MABEL</div>
+<img src="kart.webp" alt="Mabel and Duche riding their cardboard kart">
+<p>Out now. Free to play!</p>
+<div class="go">
+  <a href="https://play.google.com/store/apps/details?id=com.duchemabel.kibblecrash">Get it for Android</a>
+  <a href="https://apps.apple.com/app/id6849369251">Get it for iPhone</a>
+</div>
+<footer><a href="../">Privacy</a> · <a href="../support.html">Support</a></footer>
+</body>
+</html>
